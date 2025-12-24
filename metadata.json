@@ -1,0 +1,5 @@
+{
+  "name": "Smart-ATS Resume Architect",
+  "description": "A professional-grade ATS Resume Checker that uses AI to analyze resume-to-job-description alignment, providing semantic scoring, keyword gap analysis, and actionable improvement suggestions.",
+  "requestFramePermissions": []
+}
